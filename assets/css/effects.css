@@ -1,0 +1,122 @@
+/* ===============================
+   NOISE OVERLAY
+================================ */
+.noise {
+  position: fixed;
+  inset: 0;
+  background-image: url("../img/noise.png");
+  background-repeat: repeat;
+  opacity: 0.05;
+  pointer-events: none;
+  z-index: 2;
+}
+
+/* ===============================
+   GLITCH TEXT
+================================ */
+.glitch {
+  position: relative;
+  font-size: 64px;
+  letter-spacing: 6px;
+  color: #fff;
+  text-transform: uppercase;
+}
+
+@media (min-width: 768px) {
+  .glitch {
+    font-size: 120px;
+    letter-spacing: 10px;
+  }
+}
+
+.glitch::before,
+.glitch::after {
+  content: attr(data-text);
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  overflow: hidden;
+  color: #ff2a2a;
+  background: transparent;
+}
+
+.glitch::before {
+  animation: glitchTop 2.5s infinite linear;
+  clip-path: inset(0 0 60% 0);
+}
+
+.glitch::after {
+  animation: glitchBottom 2s infinite linear;
+  clip-path: inset(40% 0 0 0);
+}
+
+/* ===============================
+   GLITCH KEYFRAMES
+================================ */
+@keyframes glitchTop {
+  0% { transform: translate(0); }
+  20% { transform: translate(-2px, -2px); }
+  40% { transform: translate(2px, 2px); }
+  60% { transform: translate(-2px, 1px); }
+  80% { transform: translate(1px, -1px); }
+  100% { transform: translate(0); }
+}
+
+@keyframes glitchBottom {
+  0% { transform: translate(0); }
+  20% { transform: translate(2px, 1px); }
+  40% { transform: translate(-2px, -1px); }
+  60% { transform: translate(1px, 2px); }
+  80% { transform: translate(-1px, 1px); }
+  100% { transform: translate(0); }
+}
+
+/* ===============================
+   FLICKER EFFECT (SUBTLE)
+================================ */
+.flicker {
+  animation: flicker 3s infinite;
+}
+
+@keyframes flicker {
+  0% { opacity: 1; }
+  45% { opacity: 0.85; }
+  50% { opacity: 0.6; }
+  55% { opacity: 0.9; }
+  100% { opacity: 1; }
+}
+
+/* ===============================
+   SHADOW PULSE (DARK ATMOSPHERE)
+================================ */
+.shadow-pulse {
+  box-shadow: 0 0 0 rgba(255, 42, 42, 0);
+  animation: shadowPulse 2.8s infinite;
+}
+
+@keyframes shadowPulse {
+  0% {
+    box-shadow: 0 0 0 rgba(255, 42, 42, 0);
+  }
+  50% {
+    box-shadow: 0 0 40px rgba(255, 42, 42, 0.25);
+  }
+  100% {
+    box-shadow: 0 0 0 rgba(255, 42, 42, 0);
+  }
+}
+
+/* ===============================
+   SCROLL REVEAL (CSS SIDE)
+================================ */
+.reveal {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.reveal.active {
+  opacity: 1;
+  transform: translateY(0);
+}

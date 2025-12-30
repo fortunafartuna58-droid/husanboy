@@ -1,0 +1,145 @@
+.page-header {
+  padding: 120px 6% 60px;
+  text-align: center;
+}
+
+.page-header p {
+  opacity: 0.6;
+  margin-top: 16px;
+  font-size: 13px;
+}
+
+/* PORTFOLIO */
+.portfolio-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+  padding: 40px 6%;
+}
+
+@media (min-width: 768px) {
+  .portfolio-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* CONTACT */
+.contact-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  padding: 40px 6%;
+}
+
+/* SERVICES */
+.services-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 30px;
+  padding: 40px 6%;
+}
+
+@media (min-width: 768px) {
+  .services-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+
+.video-card {
+  position: relative;
+  overflow: hidden;
+  border: 1px solid #111;
+}
+
+.video-card video {
+  width: 100%;
+  display: block;
+}
+
+.video-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.55);
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 16px;
+}
+
+.video-overlay h3 {
+  font-size: 14px;
+  letter-spacing: 3px;
+}
+
+.video-overlay span {
+  font-size: 10px;
+  opacity: 0.6;
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 30px;
+}
+
+@media (min-width: 768px) {
+  .services-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.service-card {
+  border: 1px solid #111;
+  padding: 30px 24px;
+  background: rgba(0,0,0,0.4);
+}
+
+.service-card h3 {
+  font-size: 14px;
+  letter-spacing: 4px;
+  margin-bottom: 14px;
+}
+
+.service-card p {
+  font-size: 13px;
+  opacity: 0.8;
+  margin-bottom: 16px;
+}
+
+.service-card span {
+  font-size: 10px;
+  letter-spacing: 2px;
+  opacity: 0.5;
+}
+
+
+.contact-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.contact-text h2 {
+  font-size: 18px;
+  letter-spacing: 3px;
+  margin-bottom: 16px;
+}
+
+.contact-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+@media (min-width: 768px) {
+  .contact-wrap {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .contact-actions {
+    max-width: 320px;
+  }
+}

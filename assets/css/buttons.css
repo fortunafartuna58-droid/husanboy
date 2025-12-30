@@ -1,0 +1,126 @@
+/* ===============================
+   BASE BUTTON
+================================ */
+.btn {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 16px 44px;
+  margin: 10px;
+
+  font-size: 12px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  text-decoration: none;
+
+  color: #f5f5f5;
+  background: transparent;
+
+  border: 1px solid #222;
+  border-radius: 2px;
+
+  overflow: hidden;
+  cursor: pointer;
+
+  transition:
+    color 0.3s ease,
+    border-color 0.3s ease,
+    transform 0.2s ease;
+}
+
+/* TOUCH FRIENDLY (MOBILE) */
+@media (max-width: 768px) {
+  .btn {
+    width: 100%;
+    max-width: 280px;
+  }
+}
+
+/* ===============================
+   HOVER / ACTIVE
+================================ */
+.btn:hover {
+  color: #ff2a2a;
+  border-color: #ff2a2a;
+  transform: translateY(-1px);
+}
+
+.btn:active {
+  transform: scale(0.97);
+}
+
+/* ===============================
+   FIRE BUTTON (YONIB TURADI)
+================================ */
+.btn.fire {
+  color: #ff2a2a;
+  border-color: #ff2a2a;
+  box-shadow:
+    0 0 12px rgba(255,42,42,0.4),
+    inset 0 0 12px rgba(255,42,42,0.15);
+
+  animation: firePulse 1.6s infinite;
+}
+
+@keyframes firePulse {
+  0% {
+    box-shadow:
+      0 0 8px rgba(255,42,42,0.35),
+      inset 0 0 8px rgba(255,42,42,0.15);
+  }
+  50% {
+    box-shadow:
+      0 0 26px rgba(255,42,42,0.75),
+      inset 0 0 18px rgba(255,42,42,0.25);
+  }
+  100% {
+    box-shadow:
+      0 0 8px rgba(255,42,42,0.35),
+      inset 0 0 8px rgba(255,42,42,0.15);
+  }
+}
+
+/* ===============================
+   BIG BUTTON (HERO)
+================================ */
+.btn.big {
+  padding: 18px 54px;
+  font-size: 13px;
+}
+
+/* ===============================
+   GLITCH LINE EFFECT
+================================ */
+.btn::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(
+      120deg,
+      transparent 0%,
+      rgba(255,255,255,0.08) 50%,
+      transparent 100%
+    );
+  transform: translateX(-120%);
+}
+
+.btn:hover::before {
+  transform: translateX(120%);
+  transition: transform 0.6s ease;
+}
+
+/* ===============================
+   DARK SECONDARY BUTTON
+================================ */
+.btn.dark {
+  color: #aaa;
+  border-color: #333;
+}
+
+.btn.dark:hover {
+  color: #fff;
+  border-color: #555;
+}

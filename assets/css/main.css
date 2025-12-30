@@ -1,0 +1,167 @@
+/* ===============================
+   GLOBAL RESET
+================================ */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #040404;
+  color: #e5e5e5;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  overflow-x: hidden;
+  line-height: 1.6;
+}
+
+/* ===============================
+   TYPOGRAPHY
+================================ */
+h1, h2, h3 {
+  font-weight: 600;
+  letter-spacing: 3px;
+}
+
+h2 {
+  font-size: 22px;
+  margin-bottom: 20px;
+}
+
+p {
+  font-size: 14px;
+  opacity: 0.85;
+}
+
+/* ===============================
+   SECTIONS
+================================ */
+section {
+  padding: 90px 6%;
+  position: relative;
+}
+
+@media (min-width: 768px) {
+  section {
+    padding: 140px 12%;
+  }
+}
+
+/* ===============================
+   HERO
+================================ */
+.hero {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.hero-buttons {
+  margin-top: 40px;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  align-items: center;
+}
+
+@media (min-width: 768px) {
+  .hero-buttons {
+    flex-direction: row;
+    justify-content: center;
+  }
+}
+
+/* ===============================
+   TAGLINE
+================================ */
+.tagline {
+  margin-top: 30px;
+  max-width: 500px;
+  font-size: 13px;
+  opacity: 0.7;
+}
+
+/* ===============================
+   ABOUT PREVIEW
+================================ */
+.about-preview {
+  background: radial-gradient(circle at top, #0b0b0b, #040404);
+  text-align: center;
+}
+
+.about-preview p {
+  max-width: 600px;
+  margin: 0 auto 30px;
+}
+
+/* ===============================
+   FOOTER
+================================ */
+.footer {
+  padding: 40px 6%;
+  text-align: center;
+  font-size: 11px;
+  opacity: 0.5;
+  border-top: 1px solid #111;
+}
+
+/* ===============================
+   ADMIN PANEL (YASHIRIN)
+================================ */
+.admin {
+  position: fixed;
+  top: 12px;
+  right: 12px;
+  font-size: 10px;
+  color: #666;
+  z-index: 9999;
+  cursor: pointer;
+  user-select: none;
+}
+
+.admin-links {
+  display: none;
+  margin-top: 6px;
+  background: rgba(0,0,0,0.6);
+  padding: 8px;
+  border: 1px solid #111;
+}
+
+.admin:hover .admin-links {
+  display: block;
+}
+
+.admin-links a {
+  display: block;
+  font-size: 10px;
+  color: #999;
+  text-decoration: none;
+  margin: 4px 0;
+}
+
+.admin-links a:hover {
+  color: red;
+}
+
+/* ===============================
+   UTILITY
+================================ */
+.center {
+  text-align: center;
+}
+
+.hidden {
+  display: none;
+}
+
+body.reduced-motion * {
+  animation: none !important;
+  transition: none !important;
+}
